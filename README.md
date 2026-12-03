@@ -24,7 +24,7 @@ and the validation pass behave as the configuration is changed.
 | Milestone | Scope | Status |
 |-----------|-------|--------|
 | 2 | Architecture design, Hadoop build, HSGen 1 GB, verification | **Done** — on the Mac VM, in [jhkki034/big_data_benchmark](https://github.com/jhkki034/big_data_benchmark) |
-| 3 | HSSort / HSValidate performance analysis, scalability test, this GitHub page | **Done** — reducers 1–7, maps 4/8/16, data 1–8 GB, YARN pool 0.5×–2× ([results](workload/RESULTS.md)) |
+| 3 | HSSort / HSValidate performance analysis, scalability test, this GitHub page | **Done** — reducers 1–7, maps 4/8/16, data 1–8 GB, YARN pool 0.5×–2× ([results](workload/RESULTS.md), [slides & report](docs/milestone3/README.md)) |
 
 ## System description
 
@@ -77,7 +77,16 @@ Full description with diagrams, record layout and the validation logic:
 
 ## Results
 
-**Full report:** [English](workload/RESULTS.md) · [한국어](workload/REPORT_KO.md)
+**Milestone 3 deliverables:** [📊 Slides (PDF)](docs/milestone3/BigData_Team5_Milestone3_PPT.pdf) ·
+[📄 Report (PDF)](docs/milestone3/BigData_Team5_Milestone3_Report.pdf) ·
+[page previews](docs/milestone3/README.md)
+
+**Full results:** [English](workload/RESULTS.md) · [한국어](workload/REPORT_KO.md)
+
+<p>
+  <a href="docs/milestone3/BigData_Team5_Milestone3_PPT.pdf"><img src="docs/milestone3/preview/slide-01.png" width="63%" alt="Milestone 3 slides"></a>
+  <a href="docs/milestone3/BigData_Team5_Milestone3_Report.pdf"><img src="docs/milestone3/preview/report-01.png" width="25%" alt="Milestone 3 report"></a>
+</p>
 
 ### At a glance
 
@@ -223,6 +232,7 @@ not the hardware, is the limit. Software is installed under `$HOME` because
 ```
 .
 ├── README.md             this page
+├── docs/milestone3/      Milestone 3 slides and report (PDF) with page previews
 ├── conf/
 │   ├── hadoop/           core/hdfs/yarn/mapred-site, hadoop-env, workers
 │   └── kit/              our TPCx-HS parameter overlay (no kit files)
