@@ -77,8 +77,8 @@ Full description with diagrams, record layout and the validation logic:
 
 ## Results
 
-**Milestone 3 deliverables:** [📊 Slides (PDF)](docs/milestone3/BigData_Team5_Milestone3_PPT.pdf) ·
-[📄 Report (PDF)](docs/milestone3/BigData_Team5_Milestone3_Report.pdf) ·
+**Milestone 3 deliverables:** [Slides (PDF)](docs/milestone3/BigData_Team5_Milestone3_PPT.pdf) ·
+[Report (PDF)](docs/milestone3/BigData_Team5_Milestone3_Report.pdf) ·
 [page previews](docs/milestone3/README.md)
 
 **Full results:** [English](workload/RESULTS.md) · [한국어](workload/REPORT_KO.md)
